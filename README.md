@@ -111,6 +111,7 @@ This repository tracks notable **SaaS platforms** and **open-source projects** b
 - **[Recall](https://github.com/recall-ai/recall)** 🔍  
   Lightweight open-source memory plugin for local LLMs and agents with semantic search capabilities.
 
+- **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - **[SoloPup Memory](https://github.com/OakcoderX/solopup-memory)** 🧩<br>
   MIT public-beta DeepSeek Harness text-memory plugin preserving original-source references, global/project scope, conditions and correction history through lexical retrieval; model APIs may charge.
 
