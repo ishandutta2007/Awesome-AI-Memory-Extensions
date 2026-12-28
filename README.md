@@ -108,6 +108,9 @@ This repository tracks notable **SaaS platforms** and **open-source projects** b
 - **[MemoryPlugin](https://github.com/search?q=memoryplugin+llm)** 🧩  
   Community-driven open-source memory extensions for various LLM frameworks.
 
+- **[QuoteMem](https://github.com/QuoteMem/QuoteMem)** 💬<br>
+  Open-source memory service for AI agents that keeps source quotes and earlier versions of updated memories.
+
 - **[Recall](https://github.com/recall-ai/recall)** 🔍  
   Lightweight open-source memory plugin for local LLMs and agents with semantic search capabilities.
 
